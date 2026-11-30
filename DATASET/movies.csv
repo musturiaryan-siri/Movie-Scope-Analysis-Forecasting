@@ -1,0 +1,11 @@
+movie_id,movie_name,genre,budget,revenue,rating,release_year,votes
+1,Avatar,Sci-Fi,237,2923,7.9,2009,1400
+2,Titanic,Romance,200,2264,7.9,1997,1250
+3,Frozen,Animation,150,1280,7.4,2013,640
+4,Joker,Drama,55,1074,8.4,2019,1500
+5,The Dark Knight,Action,185,1006,9.0,2008,2700
+6,Inception,Sci-Fi,160,836,8.8,2010,2400
+7,Interstellar,Sci-Fi,165,701,8.7,2014,2000
+8,The Conjuring,Horror,20,319,7.5,2013,570
+9,Parasite,Thriller,15,262,8.5,2019,900
+10,Get Out,Horror,4.5,255,7.7,2017,650
